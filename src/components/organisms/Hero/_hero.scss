@@ -32,7 +32,7 @@
   .hero__title {
     color: $white;
     font-size: 7rem;
-    filter: drop-shadow(0 0 12px $yellow);
+    filter: drop-shadow(0 0 12px $green);
     @include respond-to("medium") {
       text-align: center;
       font-size: 5em;
@@ -43,7 +43,7 @@
   }
 
   span:hover {
-    color: $yellow;
+    color: $green;
   }
 
   .text__container {
@@ -71,7 +71,7 @@
     width: 100%;
     white-space: nowrap;
     overflow: hidden;
-    filter: drop-shadow(0 0 12px $yellow);
+    filter: drop-shadow(0 0 12px $green);
     color: $ufo-yellow;
     font-family: "Brush Script MT", "Lucida Handwriting", cursive;
     @include respond-to("medium") {
@@ -89,8 +89,8 @@
   }
 }
 .dark .hero__title span {
-  color: $yellow;
-  filter: drop-shadow(0 0 12px $yellow);
+  color: $green;
+  filter: drop-shadow(0 0 12px $green);
 }
 /* animation cursor blinking */
 @keyframes cursor {
@@ -108,7 +108,7 @@
 .ball-rotation {
   display: inline-block;
   animation: rodar 5s linear infinite;
-  filter: drop-shadow(0 0 12px $yellow);
+  filter: drop-shadow(0 0 12px $green);
 }
 #fullscreen-video {
   position: absolute;

@@ -1,9 +1,9 @@
 export const userData = {
-  logo: "/img/michi.png",
+  logo: "/img/supcam.png",
   name: "Super",
   lastName: "Campeones",
   userName: "Super Campeones",
-  sloganHero1: "El fútbol es mi vida ",
+  sloganHero1: "Me paró en la cancha como en la vida ",
   aboutPicture:
     "/img/toky_perfil.png",
   email: "yokycoronelchavez@gmail.com",

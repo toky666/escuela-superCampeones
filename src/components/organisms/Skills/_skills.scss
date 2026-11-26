@@ -51,8 +51,8 @@
   width: 300px;
   height: auto;
   .dark-mode & {
-    border: 1px solid $yellow;
-    filter: drop-shadow(0 0 12px $yellow);
+    border: 1px solid $green;
+    filter: drop-shadow(0 0 12px $green);
   }
 }
 
@@ -68,8 +68,8 @@
   animation: floating 4s linear infinite;
   .dark-mode & {
     color: $ufo-red;
-    border: 1px solid $yellow;
-    filter: drop-shadow(0 0 12px $yellow);
+    border: 1px solid $green;
+    filter: drop-shadow(0 0 12px $green);
   }
 }
 
@@ -77,7 +77,7 @@
   position: absolute;
   bottom: 100%;
   left: 0;
-  background-color: $ufo-red;
+  background-color: $green;
   color: hsl(0, 0%, 100%);
   padding: 6px 25px;
   font-size: 1.3rem;
@@ -112,7 +112,7 @@
 }
 
 .categorie-text:is(:hover, :focus-visible) {
-  color: $ufo-yellow;
+  color: $green;
 }
 
 .blog-list {

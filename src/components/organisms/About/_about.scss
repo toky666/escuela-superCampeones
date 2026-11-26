@@ -36,12 +36,12 @@
       display: flex;
       justify-content: center;
       .dark-mode & {
-        filter: drop-shadow(0 0 12px $yellow);
+        filter: drop-shadow(0 0 12px $green);
       }
     }
     .image__entrenamiento {
-      width: 70%;
-      height: 70%;
+      width: 380px;
+      height: auto;
       object-fit: cover; /* Solo esquina superior izquierda curvada */
       border-top-left-radius: 50px; /* Las demás esquinas quedan rectas */
       border-top-right-radius: 0;
@@ -65,8 +65,8 @@
       border-bottom-right-radius: 50px;
       border-bottom-left-radius: 0;
       .dark-mode & {
-        border: 1px solid $yellow;
-        filter: drop-shadow(0 0 12px $yellow);
+        border: 1px solid $green;
+        filter: drop-shadow(0 0 12px $green);
       }
       @include respond-to("medium") {
         height: 15rem;
@@ -83,7 +83,7 @@
         font-family: cursive;
         font-style: italic;
         .dark-mode & {
-          filter: drop-shadow(0 0 12px $yellow);
+          filter: drop-shadow(0 0 12px $green);
         }
         @include respond-to("medium") {
           font-size: 1.3rem;

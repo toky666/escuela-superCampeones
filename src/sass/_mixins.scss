@@ -148,11 +148,11 @@
     background: $text-over-light;
     background-clip: text;
     -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
+    //-webkit-text-fill-color: transparent;
   } @else if $mode == "dark" {
     background: $text-over-dark;
     background-clip: text;
     -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
+    //-webkit-text-fill-color: transparent;
   }
 }

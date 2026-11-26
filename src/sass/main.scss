@@ -27,7 +27,7 @@
   --secundary-color: #f1f1f1;
   --black: rgb(0, 0, 0);
   --white: #f1f1f1;
-  --french-blue: 0, 65, 239;
+  --french-blue: 36, 194, 102;
   //--french-violet: 10, 26, 47;
 }
 
@@ -43,7 +43,7 @@
 
 /* Color del thumb (la parte que se mueve) */
 ::-webkit-scrollbar-thumb {
-  background-color: $yellow;
+  background-color: $green;
   /* Verde brillante */
   border-radius: 4px;
 }

@@ -11,8 +11,8 @@
   position: relative;
   width: 100%;
   .dark-mode & {
-    border: 1px solid $yellow;
-    filter: drop-shadow(0 0 1px $yellow);
+    border: 1px solid $green;
+    filter: drop-shadow(0 0 1px $green);
   }
   &__img {
     height: 160px;
@@ -73,7 +73,7 @@
   background: #010412;
 }
 .card__description::-webkit-scrollbar-thumb {
-  background: $yellow;
+  background: $green;
 }
 
 .card__cara--B > *:not(:last-child) {
